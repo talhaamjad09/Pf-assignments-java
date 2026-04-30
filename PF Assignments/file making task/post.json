@@ -1,0 +1,34 @@
+{
+    "post": {
+        "author": "Alice",
+        "content": "Just finished my Java project!",
+        "date": "2024-01-20",
+        "time": "15:45",
+        "likes": {
+            "count": 15,
+            "liked by": [
+                "Bob",
+                "Charlie",
+                "Diana"
+            ]
+        },
+        "comments": [
+            {
+                "user": "Bob",
+                "comment": "Great work!"
+            },
+            {
+                "user": "Charlie",
+                "comment": "Congratulations!"
+            },
+            {
+                "user": "Diana",
+                "comment": "Well done, Alice!"
+            }
+        ],
+        "tags": [
+            "programming",
+            "java"
+        ]
+    }
+}

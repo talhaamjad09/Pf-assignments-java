@@ -1,0 +1,33 @@
+<post>
+    <author>Alice</author>
+    <content>Just finished my Java project!</content>
+    <date>2024-01-20</date>
+    <time>15:45</time>
+
+    <likes>
+        <count>15</count>
+        <liked_by>Bob</liked_by>
+        <liked_by>Charlie</liked_by>
+        <liked_by>Diana</liked_by>
+    </likes>
+
+    <comments>
+        <comment>
+            <user>Bob</user>
+            <text>Great work!</text>
+        </comment>
+        <comment>
+            <user>Charlie</user>
+            <text>Congratulations!</text>
+        </comment>
+        <comment>
+            <user>Diana</user>
+            <text>Well done, Alice!</text>
+        </comment>
+    </comments>
+
+    <tags>
+        <tag>programming</tag>
+        <tag>java</tag>
+    </tags>
+</post>

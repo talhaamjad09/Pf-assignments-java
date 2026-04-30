@@ -1,0 +1,19 @@
+{
+    "products": [
+        {
+            "name": "Laptop",
+            "Price": 1200,
+            "Stock": 15
+        },
+        {
+            "name": "Mouse",
+            "price": 25,
+            "stock": 50
+        },
+        {
+            "name": "Keyboard",
+            "price": 75,
+            "stock": 30
+        }
+    ]
+}
